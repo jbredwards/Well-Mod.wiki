@@ -1,4 +1,4 @@
-Basics #
+#Basics
 When first launching the game, an empty config option for `Data` will generate. Here you can specify different arguments for the well under different conditions.
 By default, it should look something like this:
 `data={Data:[]}`
