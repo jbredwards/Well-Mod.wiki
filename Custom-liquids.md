@@ -3,7 +3,9 @@ When first launching the game, an empty config option for `Data` will generate. 
 By default, it should look something like this:
 `data={Data:[]}`
 Inside these brackets, you can specify different fluids and generation rates for specific altitudes, biomes, and biome tags. Here is an example:
-    ```data={Data:[{MinTicks:50,MaxTicks:60,Fluid:{FluidName:"lava",Amount:1000},Biomes:["forest","plains"],BiomeTags:["nether"]}]}```
+```
+data={Data:[{MinTicks:50,MaxTicks:60,Fluid:{FluidName:"lava",Amount:1000},Biomes:["forest","plains"],BiomeTags:["nether"]}]}
+```
 
 In this example...
 
