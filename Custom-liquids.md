@@ -7,13 +7,13 @@ Inside these brackets, you can specify different fluids and generation rates for
 
 In this example...
 
-Arguments #
+# Arguments #
 **MinTicks** and **MaxTicks** delimit the random number of ticks between fluid generation. Set to the same number for a constant supply.
 **Fluid** generates a FluidStack using the same system forge uses (FluidStack.loadFluidStackFromNBT) which you need to specify in `FluidName`. You can get this using external mods like [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker). You also need to specify the amount in milibuckets of fluid (1000 mb is 1 bucket)
 **Biomes** (optional) specifies the biome registry names this fluid can generate in
 **BiomeTags** (optional) specifies the biomes registered to a forge `BiomeDictionary.Type` this fluid can generate in all. These are specified below.
 
-Biome tags ##
+## Biome tags ##
 These are registered by vanilla and specific mods on their own. You have to find them yourself, but most of the time they are self-evident.
 * HOT
 * COLD
