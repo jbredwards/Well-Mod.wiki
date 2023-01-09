@@ -3,7 +3,7 @@ When first launching the game, an empty config option for `Data` will generate. 
 By default, it should look something like this:
 `data={Data:[]}`
 Inside these brackets, you can specify different fluids and generation rates for specific altitudes, biomes, and biome tags. Here is an example:
-```data={Data:[{MinTicks:50,MaxTicks:60,Fluid:{FluidName:"lava",Amount:1000},Biomes:["forest","plains"],BiomeTags:["nether"]}]}```
+    ```data={Data:[{MinTicks:50,MaxTicks:60,Fluid:{FluidName:"lava",Amount:1000},Biomes:["forest","plains"],BiomeTags:["nether"]}]}```
 
 In this example...
 
@@ -15,34 +15,34 @@ In this example...
 
 ## Biome tags ##
 These are registered by vanilla and specific mods on their own. You have to find them yourself, but most of the time they are self-evident.
-* HOT
-* COLD
-* SPARSE
-* DENSE
-* WET
-* DRY
-* SAVANNA
-* CONIFEROUS
-* JUNGLE
-* SPOOKY
-* DEAD
-* LUSH
-* NETHER
-* END
-* MUSHROOM
-* MAGICAL
-* RARE
-* OCEAN
-* RIVER
-* WATER
-* MESA
-* FOREST
-* PLAINS
-* MOUNTAIN
-* HILLS
-* SWAMP
-* SANDY
-* SNOWY
-* WASTELAND
-* BEACH
-* VOID
+* `HOT`
+* `COLD`
+* `SPARSE`
+* `DENSE`
+* `WET`
+* `DRY`
+* `SAVANNA`
+* `CONIFEROUS`
+* `JUNGLE`
+* `SPOOKY`
+* `DEAD`
+* `LUSH`
+* `NETHER`
+* `END`
+* `MUSHROOM`
+* `MAGICAL`
+* `RARE`
+* `OCEAN`
+* `RIVER`
+* `WATER`
+* `MESA`
+* `FOREST`
+* `PLAINS`
+* `MOUNTAIN`
+* `HILLS`
+* `SWAMP`
+* `SANDY`
+* `SNOWY`
+* `WASTELAND`
+* `BEACH`
+* `VOID`
