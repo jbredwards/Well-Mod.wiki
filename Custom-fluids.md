@@ -6,10 +6,13 @@ data={Data:[]}
 ```
 Inside these brackets, you can specify different fluids and generation rates for specific altitudes, biomes, and biome tags. Here is an example:
 ```
-data={Data:[{MinTicks:50,MaxTicks:60,Fluid:{FluidName:"lava",Amount:1000},Biomes:["forest","plains"],BiomeTags:["nether"]}]}
+{Data:[
+{MinTicks:50,MaxTicks:60,Fluid:{FluidName:"lava",Amount:1000},Biomes:["forest","plains"],BiomeTags:["nether"]},
+{MinTicks:20,MaxTicks:120,Fluid:{FluidName:"crude_oil",Amount:500},Biomes:["desert"],BiomeTags:["sandy","ocean"]}
+]}
 ```
 
-In this example...
+In this example, a bucket of lava generates each 50 to 60 ticks in forests, plains, and any type of Nether biome; while half a bucket of crude oil (from any mod that adds such a fluid) generates each 20 to 120 ticks (because oil is more RNG that lava of course!) in deserts and any "sandy" or ocean type of biome.
 
 # Arguments #
 * **MinTicks** and **MaxTicks** delimit the random number of ticks between fluid generation. Set to the same number for a constant supply.
